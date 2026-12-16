@@ -10,10 +10,10 @@ My research focuses on **clustering methods, validation, and confidence estimati
 
 ## 💻 Research Projects
 
-- **CAKE: Confidence in Assignments via K-partition Ensembles**  
+- **CAKE: Confidence in Assignments via K-partition Ensembles**  ([**arXiv**](https://arxiv.org/abs/2602.18435) · [**Code**](https://github.com/semoglou/cake))
   Confidence estimation for individual clustering assignments using ensembles of partitions.  
   *Published in* **Machine Learning with Applications (2026)**.  
-  [**arXiv**](https://arxiv.org/abs/2602.18435) · [**Code**](https://github.com/semoglou/cake) 
+   
 
 - **Composite Silhouette: A Subsampling-based Aggregation Strategy**  
   Subsampling-based internal validation for selecting the number of clusters.  
@@ -30,7 +30,7 @@ My research focuses on **clustering methods, validation, and confidence estimati
 
 ## ⚙️ Packages
 
-Python packages for **clustering, validation, confidence estimation, and statistical analysis** are available on my [**PyPI profile**](https://pypi.org/user/a.semoglou/).
+Packages for **clustering, validation, confidence estimation, and statistical analysis** are available on my [**PyPI profile**](https://pypi.org/user/a.semoglou/).
 
 ## 🌐 More
 
