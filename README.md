@@ -10,7 +10,7 @@ My research focuses on **clustering methods, validation, and confidence estimati
 
 ## 💻 Research Projects
 
-- **CAKE: Confidence in Assignments via K-partition Ensembles**  ([**arXiv**](https://arxiv.org/abs/2602.18435) · [**Code**](https://github.com/semoglou/cake))
+- **CAKE: Confidence in Assignments via K-partition Ensembles**  ([**arXiv**](https://arxiv.org/abs/2602.18435) · [**Code**](https://github.com/semoglou/cake))    
   Confidence estimation for individual clustering assignments using ensembles of partitions.  
   *Published in* **Machine Learning with Applications (2026)**.  
    
