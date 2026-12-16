@@ -30,7 +30,7 @@ My research focuses on **clustering methods, validation, and confidence estimati
 
 ## ⚙️ Packages
 
-Python packages for **clustering, validation, confidence estimation, and statistical analysis** are available on my [**PyPI profile**](https://pypi.org/user/a.semoglou/).(https://pypi.org/project/confinterval/).
+Python packages for **clustering, validation, confidence estimation, and statistical analysis** are available on my [**PyPI profile**](https://pypi.org/user/a.semoglou/).
 
 ## 🌐 More
 
