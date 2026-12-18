@@ -10,7 +10,7 @@ My research focuses on **clustering methods, validation, and confidence estimati
 
 ## 💻 Research Projects
 
-- **CAKE: Confidence in Assignments via K-partition Ensembles** [↗ Paper](https://arxiv.org/abs/2602.18435) [↗ Code](https://github.com/semoglou/cake)  
+- **CAKE: Confidence in Assignments via K-partition Ensembles** &nbsp; [↗ Paper](https://arxiv.org/abs/2602.18435) [↗ Code](https://github.com/semoglou/cake)  
   Confidence estimation for individual clustering assignments using ensembles of partitions.  
   *Machine Learning with Applications* journal, 2026.
 
@@ -18,10 +18,10 @@ My research focuses on **clustering methods, validation, and confidence estimati
   Subsampling-based internal validation for selecting the number of clusters.  
   *Machine Learning and Knowledge Discovery in Databases* (ECML PKDD), 2026.
 
-- **K-Sil: Silhouette-Driven Instance-Weighted *k*-means** [↗ Paper](https://arxiv.org/abs/2506.12878) [↗ Code](https://github.com/semoglou/ksil_clustering)  
+- **K-Sil: Silhouette-Driven Instance-Weighted *k*-means** &nbsp; [↗ Paper](https://arxiv.org/abs/2506.12878) [↗ Code](https://github.com/semoglou/ksil_clustering)  
   Silhouette-driven instance weighting for more reliable centroidal clustering.
 
-- **CART: Clustering-based Analysis of Recurring Narratives for Taxonomy Construction** [↗ Paper](https://arxiv.org/abs/2611.30993) [↗ Code](https://github.com/semoglou/cart)  
+- **CART: Clustering-based Analysis of Recurring Narratives for Taxonomy Construction** &nbsp; [↗ Paper](https://arxiv.org/abs/2611.30993) [↗ Code](https://github.com/semoglou/cart)  
   Unsupervised learning and LLM-assisted narrative extraction for data-driven taxonomy construction.   
 
 
