@@ -15,7 +15,7 @@ Affiliated with the [Archimedes Research Unit](https://archimedesai.gr/en/), [At
   Subsampling-based internal validation for selecting the number of clusters.  
   *Machine Learning and Knowledge Discovery in Databases* (ECML PKDD), 2026.
 
-- **K-Sil: Silhouette-Driven Instance-Weighted *k*-means** &nbsp; [↗ Paper](https://arxiv.org/abs/2506.12878) [↗ Code](https://github.com/semoglou/ksil_clustering)  
+- **Silhouette-Driven Instance-Weighted *k*-means** &nbsp; [↗ Paper](https://arxiv.org/abs/2506.12878) [↗ Code](https://github.com/semoglou/ksil_clustering)  
   Silhouette-driven instance weighting for more reliable centroidal clustering.
 
 - **CART: Clustering-based Analysis of Recurring Narratives for Taxonomy Construction** &nbsp; [↗ Paper](https://arxiv.org/abs/2611.30993) [↗ Code](https://github.com/semoglou/cart)  
