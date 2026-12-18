@@ -21,7 +21,7 @@ Affiliated with the [Archimedes Research Unit](https://archimedesai.gr/en/), [At
 - **CART: Clustering-based Analysis of Recurring Narratives for Taxonomy Construction** &nbsp; [↗ Paper](https://arxiv.org/abs/2611.30993) [↗ Code](https://github.com/semoglou/cart)  
   Unsupervised learning and LLM-assisted narrative extraction for data-driven taxonomy construction.   
 
-Unsupervised learning and statistical analysis Python packages are available on my [PyPI profile](https://pypi.org/user/semoglou/).
+Unsupervised learning and statistical analysis packages are available on my [PyPI profile](https://pypi.org/user/semoglou/).
 
 ## 🌐 More
 
