@@ -24,7 +24,7 @@ Affiliated with the [Archimedes Research Unit](https://archimedesai.gr/en/), [At
 
 ## ⚙️ Packages
 
-Packages for **clustering, validation, confidence estimation, and statistical analysis** are available on my [**PyPI profile**](https://pypi.org/user/a.semoglou/).
+Python packages for unsupervised learning and statistical analysis** are available on my [**PyPI profile**](https://pypi.org/user/a.semoglou/).
 
 ## 🌐 More
 
