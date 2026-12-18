@@ -2,11 +2,8 @@
 
 I’m a **PhD candidate in Machine Learning** working on **Unsupervised Learning, Clustering, Pattern Recognition, and Natural Language Processing**.
 My research focuses on **clustering methods, validation, and confidence estimation**, with applications to structured and textual data.
-<p>
-  Affiliated with the <b>Archimedes Research Unit, Athena Research Center</b>
-  &nbsp;&nbsp;
-  <a href="https://www.athenarc.gr/en"><img src="https://raw.githubusercontent.com/semoglou/cake/main/logos/AthenaRC_Archimedes_Unit_Logo_EN_Standard_Colour.png" width="100" alt="Athena Research Center and Archimedes Research Unit"></a>
-</p>
+
+Affiliated with the [Archimedes Research Unit, Athena Research Center](https://www.athenarc.gr/en).
 
 ## 💻 Research Projects
 
