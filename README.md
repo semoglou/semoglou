@@ -11,7 +11,7 @@ Affiliated with the [Archimedes Research Unit](https://archimedesai.gr/en/), [At
   Confidence estimation for individual clustering assignments using ensembles of partitions.  
   *Machine Learning with Applications* journal, 2026.
 
-- **Composite Silhouette: A Subsampling-based Aggregation Strategy** &nbsp; [↗ Paper](https://link.springer.com/chapter/10.1007/978-3-032-37654-1_38)  
+- **Composite Silhouette: A Subsampling-based Aggregation Strategy** &nbsp; [↗ Paper](https://link.springer.com/chapter/10.1007/978-3-032-37654-1_38) [↗ Code](https://github.com/semoglou/compsil)  
   Subsampling-based internal validation for selecting the number of clusters.  
   *Machine Learning and Knowledge Discovery in Databases* (ECML PKDD), 2026.
 
