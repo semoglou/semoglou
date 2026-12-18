@@ -10,19 +10,23 @@ My research focuses on **clustering methods, validation, and confidence estimati
 
 ## 💻 Research Projects
 
-- **CAKE: Confidence in Assignments via K-partition Ensembles** [↗ Paper](https://arxiv.org/abs/2602.18435) [↗ Code](https://github.com/semoglou/cake)  
+- **CAKE: Confidence in Assignments via K-partition Ensembles** 
   Confidence estimation for individual clustering assignments using ensembles of partitions.  
-  *Published in* **Machine Learning with Applications (2026)**.
+  *Published in* **Machine Learning with Applications (2026)**.  
+  [↗ Paper](https://arxiv.org/abs/2602.18435) [↗ Code](https://github.com/semoglou/cake)  
 
-- **Composite Silhouette: A Subsampling-based Aggregation Strategy** [↗ Paper](https://arxiv.org/abs/2604.13816) [↗ Code](https://github.com/semoglou/compsil)  
+- **Composite Silhouette: A Subsampling-based Aggregation Strategy** 
   Subsampling-based internal validation for selecting the number of clusters.  
   *Presented at* **ECML PKDD 2026** *and published in the* **Springer Research Track proceedings**.
+  [↗ Paper](https://arxiv.org/abs/2604.13816) [↗ Code](https://github.com/semoglou/compsil)  
 
-- **K-Sil: Silhouette-Driven Instance-Weighted *k*-means** [↗ Paper](https://arxiv.org/abs/2506.12878) [↗ Code](https://github.com/semoglou/ksil_clustering)  
+- **K-Sil: Silhouette-Driven Instance-Weighted *k*-means** 
   Silhouette-driven instance weighting for more reliable centroidal clustering.
+  [↗ Paper](https://arxiv.org/abs/2506.12878) [↗ Code](https://github.com/semoglou/ksil_clustering)  
 
-- **CART: Clustering-based Analysis of Recurring Narratives for Taxonomy Construction** [↗ Paper](https://arxiv.org/abs/2611.30993) [↗ Code](https://github.com/semoglou/cart)  
+- **CART: Clustering-based Analysis of Recurring Narratives for Taxonomy Construction** 
   Unsupervised learning and LLM-assisted narrative extraction for data-driven taxonomy construction.
+  [↗ Paper](https://arxiv.org/abs/2611.30993) [↗ Code](https://github.com/semoglou/cart)  
 
 
 ## ⚙️ Packages
