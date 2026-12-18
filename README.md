@@ -13,7 +13,7 @@ Affiliated with the [Archimedes Research Unit](https://archimedesai.gr/en/), [At
 
 - **Composite Silhouette: A Subsampling-based Aggregation Strategy** &nbsp; [↗ Paper](https://link.springer.com/chapter/10.1007/978-3-032-37654-1_38) [↗ Code](https://github.com/semoglou/compsil)  
   Subsampling-based internal validation for selecting the number of clusters.  
-  *Machine Learning and Knowledge Discovery in Databases* (ECML PKDD), 2026.
+  *Machine Learning and Knowledge Discovery in Databases* conference (*ECML PKDD*), 2026.
 
 - **Silhouette-Driven Instance-Weighted *k*-means** &nbsp; [↗ Paper](https://arxiv.org/abs/2506.12878) [↗ Code](https://github.com/semoglou/ksil_clustering)  
   Silhouette-driven instance weighting for more reliable centroidal clustering.
