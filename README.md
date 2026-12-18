@@ -14,7 +14,7 @@ My research focuses on **clustering methods, validation, and confidence estimati
   Confidence estimation for individual clustering assignments using ensembles of partitions.  
   *Machine Learning with Applications* journal, 2026.
 
-- **Composite Silhouette: A Subsampling-based Aggregation Strategy** [↗ Paper](https://arxiv.org/abs/2604.13816) [↗ Code](https://github.com/semoglou/compsil)  
+- **Composite Silhouette: A Subsampling-based Aggregation Strategy** &nbsp; [↗ Paper](https://arxiv.org/abs/2604.13816) [↗ Code](https://github.com/semoglou/compsil)  
   Subsampling-based internal validation for selecting the number of clusters.  
   *Machine Learning and Knowledge Discovery in Databases* (ECML PKDD), 2026.
 
