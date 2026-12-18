@@ -7,11 +7,11 @@ Affiliated with the [Archimedes Research Unit](https://archimedesai.gr/en/), [At
 
 ## 💻 Research Projects
 
-- **CAKE: Confidence in Assignments via K-partition Ensembles** &nbsp; [↗ Paper](https://arxiv.org/abs/2602.18435) [↗ Code](https://github.com/semoglou/cake)  
+- **CAKE: Confidence in Assignments via K-partition Ensembles** &nbsp; [↗ Paper](https://www.sciencedirect.com/science/article/pii/S2666827026000800) [↗ Code](https://github.com/semoglou/cake)  
   Confidence estimation for individual clustering assignments using ensembles of partitions.  
   *Machine Learning with Applications* journal, 2026.
 
-- **Composite Silhouette: A Subsampling-based Aggregation Strategy** &nbsp; [↗ Paper](https://arxiv.org/abs/2604.13816) [↗ Code](https://github.com/semoglou/compsil)  
+- **Composite Silhouette: A Subsampling-based Aggregation Strategy** &nbsp; [↗ Paper](https://link.springer.com/chapter/10.1007/978-3-032-37654-1_38)  
   Subsampling-based internal validation for selecting the number of clusters.  
   *Machine Learning and Knowledge Discovery in Databases* (ECML PKDD), 2026.
 
