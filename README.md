@@ -1,7 +1,7 @@
 ## Hi, I’m Aggelos 👋🏻
 
 I’m a **PhD candidate in Machine Learning** working on **Unsupervised Learning, Pattern Recognition, and Natural Language Processing**. My research focuses on **clustering algorithms, internal validation, and unsupervised confidence estimation**, with applications to structured and textual data.  
-Affiliated with the [Archimedes Research Unit](https://archimedesai.gr/en/), [Athena Research Center](https://www.athenarc.gr/en).
+Affiliated with [AUEB](https://www.aueb.gr/en) and the [Archimedes Research Unit](https://archimedesai.gr/en/), [Athena Research Center](https://www.athenarc.gr/en).
 
 ## 💻 Research Projects
 
